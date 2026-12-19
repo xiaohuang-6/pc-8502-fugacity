@@ -1,0 +1,2 @@
+{"utc": "2026-12-19T19:16:39.435898+00:00", "argv": ["python3", "--version"], "output": "Python 3.6.15\n", "returncode": 0}
+{"utc": "2026-12-19T19:16:39.448183+00:00", "argv": ["sh", "verify.sh"], "output": "N = 800 interpolation multiplicity = 8\nLaurent norm of twice the interpolant = 455069156479998\nPASS\n", "returncode": 0}

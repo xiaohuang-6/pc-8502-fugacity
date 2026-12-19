@@ -1,0 +1,3 @@
+N = 800 interpolation multiplicity = 8
+Laurent norm of twice the interpolant = 455069156479998
+PASS
